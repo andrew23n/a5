@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+:root {
+  --bg: #0f1115; --panel: #181b22; --line: #2a2f3a; --accent: #ff6a1a;
+  --bs-body-bg: var(--bg); --bs-body-color: #e8eaf0; --bs-secondary-color: #9aa3b2;
+  --bs-link-color: var(--accent); --bs-link-hover-color: #ff8c4d;
+}
+h1, h2, .brand, .big, .fp { font-family: 'Bebas Neue', Impact, sans-serif; letter-spacing: .04em; font-weight: 400; }
+h1 { font-size: 2.4rem; } h2 { font-size: 1.6rem; color: var(--accent); }
+.text-muted { color: var(--bs-secondary-color) !important; }
+
+.topbar { background: var(--panel); border-bottom: 3px solid var(--accent);
+  a { color: #e8eaf0; text-decoration: none; padding-bottom: 2px; &.active { border-bottom: 2px solid var(--accent); } }
+  .brand { font-size: 1.8rem; span { color: var(--accent); } } }
+
+.card { background: var(--panel); color: inherit; border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .35); }
+.game-card { transition: transform .15s, border-color .15s; color: inherit;
+  &:hover, &:focus-visible { transform: translateY(-3px); border-color: var(--accent); } }
+.status { font-size: .85rem; color: var(--bs-secondary-color); &.live { color: #4ade80; font-weight: 700; } }
+.accent { color: var(--accent); }
+.big { font-size: 2.6rem; color: var(--accent); }
+.fp { font-size: 1.8rem; color: var(--accent); line-height: 1; }
+.headshot { border-radius: 8px; object-fit: cover; background: var(--line); }
+
+.btn-accent { background: var(--accent); border-color: var(--accent); color: #111; font-weight: 700;
+  &:hover, &:focus-visible { background: #ff8c4d; border-color: #ff8c4d; color: #111; } }
+.form-control { background: var(--panel); border-color: var(--line); color: #e8eaf0; border-radius: 10px;
+  &:focus { background: var(--panel); color: #e8eaf0; border-color: var(--accent); box-shadow: 0 0 0 .2rem rgba(255, 106, 26, .25); } }
